@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#102b59">
+  <title>Una sonrisa y una reflexión | Iglesia Nueva Vida</title>
+  <style>
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100vh;display:grid;place-items:center;padding:18px;
+      font-family:Arial,Helvetica,sans-serif;background:linear-gradient(145deg,#dbeafe,#fef3c7 55%,#e0e7ff)}
+    .poster{width:min(100%,520px);min-height:690px;border:8px solid #fff;border-radius:30px;
+      overflow:hidden;background:#102b59;box-shadow:0 18px 50px #102b5940;display:flex;flex-direction:column}
+    .top{padding:25px 22px 12px;text-align:center;color:white}
+    .eyebrow{font-size:14px;font-weight:800;letter-spacing:2px;color:#fde68a}
+    h1{font-size:clamp(32px,8vw,48px);line-height:1.02;margin:10px 0;color:#fff;text-shadow:3px 4px 0 #071a39}
+    .joke-title{display:inline-block;background:#ffdf5d;color:#102b59;border-radius:18px;padding:12px 18px;
+      font-size:clamp(20px,5vw,27px);font-weight:900;margin:7px 0}
+    .art{flex:1;min-height:190px;display:grid;place-items:center;padding:8px 20px;position:relative}
+    .emoji{font-size:clamp(100px,28vw,150px);filter:drop-shadow(0 10px 0 #071a3940)}
+    .speech{position:absolute;right:14px;top:12px;max-width:58%;background:#fff;color:#102b59;
+      padding:12px 14px;border-radius:20px;font-weight:800;font-size:15px;box-shadow:0 5px 0 #cbd5e1}
+    .message{margin:0 18px 18px;background:#fffdf5;border:4px solid #fbbf24;border-radius:22px;
+      padding:19px 17px;text-align:center;color:#102b59}
+    .label{font-size:14px;font-weight:900;letter-spacing:1.5px;color:#2563eb;text-transform:uppercase}
+    .joke{font-size:clamp(19px,5vw,24px);font-weight:800;line-height:1.25;margin:9px 0 15px}
+    .reflection{border-top:2px dashed #cbd5e1;padding-top:13px;font-size:18px;line-height:1.3;font-weight:700}
+    .reflection strong{display:block;color:#d97706;font-size:14px;letter-spacing:1px;margin-bottom:5px}
+    .verse{margin-top:10px;font-size:14px;font-weight:900;color:#1d4ed8}
+    .wifi-action{margin:0 18px 18px}
+    .wifi-button{width:100%;border:0;border-radius:18px;padding:17px 12px;background:linear-gradient(180deg,#38bdf8,#1d4ed8);
+      color:white;font-size:20px;font-weight:900;box-shadow:0 6px 0 #12377d;cursor:pointer}
+    .wifi-button:active{transform:translateY(4px);box-shadow:0 2px 0 #12377d}
+    .reveal{display:none;margin:0 18px 20px;background:#eff6ff;border:4px solid #fbbf24;border-radius:22px;
+      padding:14px;text-align:center;color:#102b59}
+    .reveal.show{display:block;animation:pop .35s ease-out}
+    .reveal img{display:block;width:100%;max-width:330px;max-height:390px;object-fit:contain;margin:0 auto 10px;border-radius:16px}
+    .reveal h2{font-size:25px;margin:8px 0;color:#1d4ed8}
+    .reveal p{font-size:19px;font-weight:800;line-height:1.3;margin:8px 0}
+    @keyframes pop{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:scale(1)}}
+    footer{text-align:center;color:#fff;padding:0 12px 18px;font-weight:800;letter-spacing:.5px}
+    .hidden{display:none}
+    @media(max-width:380px){.poster{min-height:640px}.speech{font-size:13px}.message{padding:15px 12px}}
+  </style>
+</head>
+<body>
+  <main class="poster" aria-live="polite">
+    <header class="top">
+      <div class="eyebrow">IGLESIA NUEVA VIDA PRESENTA</div>
+      <h1>¡TE ATRAPAMOS!</h1>
+      <div class="joke-title" id="headline">¿Buscando Wi-Fi?</div>
+    </header>
+    <section class="art">
+      <div class="emoji" id="emoji">📱</div>
+      <div class="speech" id="speech">¡Primero una sonrisa! 😄</div>
+    </section>
+    <section class="message">
+      <div class="label" id="label">😂 Humor cristiano</div>
+      <p class="joke" id="joke">Buscas la contraseña del Wi-Fi con más fe que la respuesta a tus oraciones.</p>
+      <div class="reflection"><strong>💭 REFLEXIÓN</strong><span id="reflection">No pierdas tu conexión con Dios por estar conectado al mundo.</span></div>
+      <div class="verse" id="verse">Romanos 12:2</div>
+    </section>
+    <div class="wifi-action">
+      <button class="wifi-button" id="wifiButton" type="button">📶 Ver contraseña del Wi-Fi</button>
+    </div>
+    <section class="reveal" id="reveal" aria-live="polite">
+      <img src="img/conejo-comunion.png" alt="Conejito con cinturón y Biblia">
+      <h2>¡JAJAJA, TE ATRAPAMOS! 😂</h2>
+      <p>¡No hay contraseña por aquí!</p>
+      <p>Mejor ve a buscar más comunión con Dios. ¡Esa sí es una conexión que vale la pena!</p>
+      <div class="verse">📖 Mateo 6:33</div>
+    </section>
+    <footer>IGLESIA NUEVA VIDA · UNA SONRISA Y UNA REFLEXIÓN</footer>
+  </main>
+  <script>
+    const cards = [
+      {headline:"¿Buscando Wi-Fi?",emoji:"📱",speech:"¡Primero una sonrisa! 😄",
+       joke:"Buscas la contraseña del Wi-Fi con más fe que la respuesta a tus oraciones.",
+       reflection:"No pierdas tu conexión con Dios por estar conectado al mundo.",verse:"Romanos 12:2"},
+      {headline:"¿Llegaste tempranito?",emoji:"⏰",speech:"¡El culto ya casi termina! 😂",
+       joke:"Dijiste: «Hoy llegaré antes que todos»… y llegaste para el último amén.",
+       reflection:"Dale a Dios lo mejor de tu tiempo.",verse:"Colosenses 3:23"},
+      {headline:"¿Cinco minutitos?",emoji:"🙏",speech:"¡El celular te distrajo otra vez! 📲",
+       joke:"Te arrodillaste para orar cinco minutos y terminaste viendo videos media hora.",
+       reflection:"Haz de la oración una prioridad.",verse:"1 Tesalonicenses 5:17"},
+      {headline:"¡A cantar con ganas!",emoji:"🎤",speech:"¡Aunque no tengas micrófono! 😆",
+       joke:"En el coro cantas tan fuerte que hasta el micrófono pide descanso.",
+       reflection:"Alaba a Dios con todo tu corazón.",verse:"Salmos 100:2"},
+      {headline:"¿Dónde está tu Biblia?",emoji:"📖",speech:"¡No está en modo avión! 😄",
+       joke:"Tu celular nunca se te pierde… pero tu Biblia siempre está buscando ubicación.",
+       reflection:"Guarda la Palabra en tu corazón.",verse:"Salmos 119:11"},
+      {headline:"¡Día de ayuno!",emoji:"🍞",speech:"¡Resiste, hermano! 😂",
+       joke:"Dijiste que hoy ayunarías, pero la cocina te está llamando por tu nombre.",
+       reflection:"Busca a Dios con sinceridad.",verse:"Mateo 6:17-18"},
+      {headline:"¿Ya perdonaste?",emoji:"🤝",speech:"¡Suelta ese enojo! 😊",
+       joke:"Dices «Dios te bendiga», pero todavía tienes archivado el enojo desde el domingo pasado.",
+       reflection:"Perdona así como Dios te perdonó.",verse:"Efesios 4:32"},
+      {headline:"¡Dios te está viendo!",emoji:"👀",speech:"¡También cuando nadie te ve! 😇",
+       joke:"En la iglesia: «Amén». En casa: «Después ordeno mi cuarto».",
+       reflection:"Sé fiel también en lo pequeño.",verse:"Lucas 16:10"}
+    ];
+    // Elegir una tarjeta al azar cada vez que se abre o recarga la página.
+    let index = Math.floor(Math.random() * cards.length);
+    const c = cards[index];
+    document.getElementById("headline").textContent = c.headline;
+    document.getElementById("emoji").textContent = c.emoji;
+    document.getElementById("speech").textContent = c.speech;
+    document.getElementById("joke").textContent = c.joke;
+    document.getElementById("reflection").textContent = c.reflection;
+    document.getElementById("verse").textContent = c.verse;
+
+    document.getElementById("wifiButton").addEventListener("click", () => {
+      const reveal = document.getElementById("reveal");
+      reveal.classList.add("show");
+      document.getElementById("wifiButton").textContent = "😂 ¡Sorpresa!";
+      reveal.scrollIntoView({behavior:"smooth", block:"center"});
+    });
+  </script>
+</body>
+</html>

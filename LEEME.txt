@@ -1,0 +1,10 @@
+UNA SONRISA Y UNA REFLEXIÓN - IGLESIA NUEVA VIDA
+
+1. Sube el archivo index.html y la carpeta img a un repositorio nuevo de GitHub.
+2. En GitHub, entra a Settings > Pages.
+3. En Build and deployment selecciona Deploy from a branch.
+4. Selecciona la rama main y la carpeta /(root), luego Save.
+5. Espera a que GitHub Pages publique el sitio.
+6. Abre la dirección que te dé GitHub Pages. Cada vez que se abra o recargue aparecerá una tarjeta al azar.
+
+No contiene nombre ni contraseña de Wi-Fi.
